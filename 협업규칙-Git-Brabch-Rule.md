@@ -1,7 +1,8 @@
 ## Branch Rule
 - master: 배포용
 - develop: 개발
-- feat/{기능이름}-{이슈번호}: 기능 개발  
+- feat/{기능이름}-{이슈번호}: 기능 개발 
+- bug/{이슈번호}: 버그 수정 
 
 기능 개발이 끝나면 develop로 merge한다.  
 PR -> 코드리뷰 or Approve -> merge
