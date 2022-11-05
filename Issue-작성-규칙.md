@@ -5,13 +5,13 @@
 작업 내용을 적어줍니다.
 
 # 2. 본문
-## 기능
+## 기능(feat)
 ```
 ---
 name: Feature Template
 about: 구현할 기능을 이슈에 등록한다.
 title: '이슈의 제목을 입력해주세요!'
-labels: ''
+labels: 'feat'
 assignees: ''
 ---
 
@@ -25,13 +25,13 @@ assignees: ''
 
 ```
 
-## 버그
+## 버그(bug)
 ```
 ---
 name: Bug Template
 about: 버그를 이슈에 등록한다.
 title: '이슈의 제목을 입력해주세요!'
-labels: ''
+labels: 'bug'
 assignees: ''
 ---
 
